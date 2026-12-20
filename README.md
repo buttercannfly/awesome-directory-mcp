@@ -1,4 +1,6 @@
 # awesome-directory-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buttercannfly-awesome-directory-mcp-33cfe87f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buttercannfly-awesome-directory-mcp-33cfe87f)
+
 
 Official MCP server for searching and checking eligibility across **11 CI-curated open-source awesome directories** (**1,120+ live-verified entries** covering MCP servers, SEO/GEO tools, AI skills, Claude Code, AI agents, devtools, vibe coding, SaaS directories, Chrome extensions, and browser/indie games).
 
