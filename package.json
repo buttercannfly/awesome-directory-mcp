@@ -1,7 +1,7 @@
 {
   "name": "awesome-directory-mcp",
-  "version": "1.0.0",
-  "description": "MCP server for discovering and validating open-source tools across 11 CI-curated awesome directories (1,120+ live-verified entries).",
+  "version": "1.1.0",
+  "description": "Zero-install Remote & stdio MCP server for discovering 1,200+ live-verified open-source tools across 11 CI-curated awesome directories.",
   "type": "module",
   "license": "MIT",
   "bin": {
